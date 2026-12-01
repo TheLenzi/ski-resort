@@ -1,0 +1,1 @@
+"Preise sind sehr kapitalistisch und im late stage"
