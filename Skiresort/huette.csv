@@ -1,6 +1,7 @@
-Name;Ort;Preis
-Bergschlössl;Schladming;18
-Panorama Alm;Kitzbühel;24
-Gipfelhütte;Sölden;22
-Kaiserblick;Ischgl;28
-Alpenresidenz;Lech am Arlberg;32
+Name;Position;Gehalt
+Max Müller;Hüttenchef;4500
+Stefan Bauer;Koch;3800
+Lukas Gruber;Kellner;3200
+Anna Berger;Barkeeperin;3500
+Thomas Hofer;Manager;5000
+Sarah Leitner;Servicekraft;3000
