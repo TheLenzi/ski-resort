@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\jonas\\Desktop\\Schule\\APR\\ski-resort\\Skiresort\\Skiresort.csproj": {}
+    "/Users/thelenzi/Desktop/APR/ski-resort/Skiresort/Skiresort.csproj": {}
   },
   "projects": {
-    "C:\\Users\\jonas\\Desktop\\Schule\\APR\\ski-resort\\Skiresort\\Skiresort.csproj": {
+    "/Users/thelenzi/Desktop/APR/ski-resort/Skiresort/Skiresort.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\jonas\\Desktop\\Schule\\APR\\ski-resort\\Skiresort\\Skiresort.csproj",
+        "projectUniqueName": "/Users/thelenzi/Desktop/APR/ski-resort/Skiresort/Skiresort.csproj",
         "projectName": "Skiresort",
-        "projectPath": "C:\\Users\\jonas\\Desktop\\Schule\\APR\\ski-resort\\Skiresort\\Skiresort.csproj",
-        "packagesPath": "C:\\Users\\jonas\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\jonas\\Desktop\\Schule\\APR\\ski-resort\\Skiresort\\obj\\",
+        "projectPath": "/Users/thelenzi/Desktop/APR/ski-resort/Skiresort/Skiresort.csproj",
+        "packagesPath": "/Users/thelenzi/.nuget/packages/",
+        "outputPath": "/Users/thelenzi/Desktop/APR/ski-resort/Skiresort/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\jonas\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "/Users/thelenzi/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -64,7 +64,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/10.0.401/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
