@@ -27,3 +27,6 @@ C:\Users\jonas\Desktop\Schule\APR\ski-resort\Skiresort\obj\Debug\net10.0\refint\
 C:\Users\jonas\Desktop\Schule\APR\ski-resort\Skiresort\obj\Debug\net10.0\Skiresort.pdb
 C:\Users\jonas\Desktop\Schule\APR\ski-resort\Skiresort\obj\Debug\net10.0\Skiresort.genruntimeconfig.cache
 C:\Users\jonas\Desktop\Schule\APR\ski-resort\Skiresort\obj\Debug\net10.0\ref\Skiresort.dll
+C:\Users\jonas\Desktop\Schule\APR\ski-resort\Skiresort\bin\Debug\net10.0\ski-hütte.csv
+C:\Users\jonas\Desktop\Schule\APR\ski-resort\Skiresort\bin\Debug\net10.0\Skiresort.staticwebassets.runtime.json
+C:\Users\jonas\Desktop\Schule\APR\ski-resort\Skiresort\obj\Debug\net10.0\compressed\rkvkdex32n-{0}-59fzhn1aq0-59fzhn1aq0.gz
