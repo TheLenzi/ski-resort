@@ -24,6 +24,8 @@ app.MapGet("/api/huette", () =>
     return Results.Ok(rows);
 });
 
+app.MapSemicolonCsv("/api/restaurant", "Restaurant.csv");
+
 app.Run();
 
 static string[] ParseCsvRow(string line)
