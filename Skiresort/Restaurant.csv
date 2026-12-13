@@ -1,5 +1,4 @@
-id;name;standort;anzahlPlaetze
-1;Almhuette;Talstation;80
-2;Panoramarestaurant;Bergstation;120
-3;Skihuette;Mittelstation;60
-
+name;standort;anzahlPlaetze
+Almhuette;Talstation;80
+Panoramarestaurant;Bergstation;120
+Skihuette;Mittelstation;60
