@@ -4,7 +4,7 @@ class Restaurant(string pfad) // Program.cs übergibt hier den Pfad zur CSV.
 {
     public IResult AlleRestaurants() // IResult steht für die HTTP-Antwort an den Client.
     {
-        string[] zeilen = Csv.LiesZeilen(pfad); // Jede CSV-Zeile ist ein eigener Text im Array.
+        string[] zeilen = File.ReadAllLines(pfad); // Jede CSV-Zeile ist ein eigener Text im Array.
         var liste = new List<object>(); // Hier sammeln wir die Datensätze für die Antwort.
 
         for (int i = 1; i < zeilen.Length; i++) // i startet bei 1, damit wir die Kopfzeile überspringen.

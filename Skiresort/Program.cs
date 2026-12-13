@@ -1,6 +1,7 @@
 var app = WebApplication.CreateBuilder(args).Build(); // Erstellt und konfiguriert die Webanwendung.
 
-app.UseFileServer(); // Liefert die Startseite und Dateien aus wwwroot.
+// Ohne Bereich bleibt der Browser schwarz.
+app.MapGet("/", () => Results.Content("<style>body{background:black}</style>", "text/html"));
 
 string ordner = app.Environment.ContentRootPath; // Der Projektordner ist der Ausgangspunkt für die CSV-Pfade.
 // Path.Combine verbindet Ordner und Dateinamen.
