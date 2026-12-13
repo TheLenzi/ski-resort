@@ -1,8 +1,16 @@
+using System.Text.Json;
+
 class Skihuetten(string pfad)
 {
+    private readonly object datei = new();
+
     public IResult AlleSkihuetten()
     {
-        string[] zeilen = File.ReadAllLines(pfad);
+        string[] zeilen;
+        lock (datei)
+        {
+            zeilen = File.ReadAllLines(pfad);
+        }
         var liste = new List<object>();
 
         // Zeile 0 enthält die Spaltennamen.
@@ -20,5 +28,25 @@ class Skihuetten(string pfad)
         }
 
         return Results.Json(liste);
+    }
+
+    public IResult SkihuettenAnlegen(JsonElement daten)
+    {
+        string? huette = Csv.LiesText(daten, "huette");
+        string? essen = Csv.LiesText(daten, "essen");
+        string? plaetze = Csv.LiesText(daten, "plaetze");
+
+        if (huette == null || essen == null || plaetze == null)
+        {
+            return Results.BadRequest("Alle drei Felder müssen Text ohne Semikolon oder Zeilenumbruch enthalten.");
+        }
+
+        string zeile = huette + ";" + essen + ";" + plaetze;
+        lock (datei)
+        {
+            Csv.Anhaengen(pfad, zeile);
+        }
+
+        return Results.Created("/skihuetten", new { huette, essen, plaetze });
     }
 }

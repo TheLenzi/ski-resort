@@ -12,4 +12,8 @@ app.MapGet("/restaurant", restaurant.AlleRestaurants);
 app.MapGet("/skiverleih", skiverleih.AlleSkiverleih);
 app.MapGet("/skihuetten", skihuetten.AlleSkihuetten);
 
+app.MapPost("/restaurant", restaurant.RestaurantAnlegen);
+app.MapPost("/skiverleih", skiverleih.SkiverleihAnlegen);
+app.MapPost("/skihuetten", skihuetten.SkihuettenAnlegen);
+
 app.Run();
