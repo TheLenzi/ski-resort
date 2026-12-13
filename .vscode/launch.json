@@ -1,0 +1,21 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Skiresort starten",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "Skiresort bauen",
+            "program": "${workspaceFolder}/Skiresort/bin/Debug/net10.0/Skiresort.dll",
+            "cwd": "${workspaceFolder}/Skiresort",
+            "env": {
+                "ASPNETCORE_ENVIRONMENT": "Development",
+                "ASPNETCORE_URLS": "http://localhost:5025"
+            },
+            "serverReadyAction": {
+                "action": "openExternally",
+                "pattern": "Now listening on: (http://localhost:5025)"
+            }
+        }
+    ]
+}
